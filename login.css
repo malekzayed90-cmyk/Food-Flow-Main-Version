@@ -1,0 +1,141 @@
+* {
+    font-family: 'Google Sans' , sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(./pictures/environment.png);
+    background-size: cover;
+}
+
+.wrapper {
+    width: 46rem;
+    backdrop-filter: blur(10px);
+    border: 0.2rem solid rgba(17, 17, 17, 0.404);
+    border-radius: 1rem;
+    color: white;
+    padding: 3rem 4rem;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, .2);
+}
+
+.wrapper h1 {
+    font-size: 3.6rem;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.wrapper .input-box {
+    width: 100%;
+    position: relative;
+    height: 5rem;
+    margin: 3rem 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color: rgb(255, 255, 255);
+    padding: 20px 45px 20px 20px;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: rgb(95, 97, 3);
+    box-shadow: 0 0 5px rgb(95, 97, 3), 0 0 10px rgb(95, 97, 3), 0 0 20px rgb(95, 97, 3);
+}
+
+.input-box input::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+}
+
+.wrapper .remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.45rem;
+    margin: -1.5rem 0 1.5rem;
+}
+
+.remember-forgot label input {
+    accent-color: white;
+    margin-right: 3px;
+}
+
+.remember-forgot label span {
+    color: rgb(255, 255, 255);
+}
+
+.remember-forgot a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.wrapper .button {
+    width: 100%;
+    height: 4.5rem;
+    background: #375205;
+    border: none;
+    outline: none;
+    border-radius: 4rem;
+    cursor: pointer;
+    font-size: 1.6rem;
+    color: white;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.wrapper .button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .2);
+    background-color: rgb(110, 153, 30);
+}
+
+.wrapper .button:active {
+    transform: scale(0.85);
+}
+
+.wrapper .register-link {
+    font-size: 1.45rem;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.register-link p {
+    color: rgb(255, 255, 255);
+}
+.register-link p a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
